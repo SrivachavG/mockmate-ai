@@ -124,7 +124,7 @@ class ResumeAnalyzerViewModel(private val container: AppContainer) : ViewModel()
             analyzingFlow.value = true
             errorFlow.value = null
             val sampleText = """
-                Rani — Android Engineer
+                SRI VACHAV — Android Engineer
                 Skills: Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit, Supabase, Material 3, Git, CI/CD, JUnit
                 Experience:
                 - Mobile Engineering Intern at PulseTech (2025): Built offline-first Compose modules reducing cold-start latency by 32% across 50,000+ users.

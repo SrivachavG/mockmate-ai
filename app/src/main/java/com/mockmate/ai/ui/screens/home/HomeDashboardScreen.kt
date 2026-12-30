@@ -89,7 +89,7 @@ fun HomeDashboardScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     var showNotifications by remember { mutableStateOf(false) }
 
-    val firstName = state.profile?.fullName?.substringBefore(" ") ?: "Rani"
+    val firstName = state.profile?.fullName?.takeIf { it.isNotBlank() } ?: "SRI VACHAV"
 
     LazyColumn(
         modifier = Modifier
@@ -120,7 +120,7 @@ fun HomeDashboardScreen(
                         contentAlignment = Alignment.Center
                     ) {
                         Text(
-                            text = state.profile?.avatarInitials ?: "R",
+                            text = state.profile?.avatarInitials ?: "SV",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
                             color = LimePrimary

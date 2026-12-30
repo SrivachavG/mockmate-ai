@@ -10,7 +10,7 @@ CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 -- ============================================================================
 CREATE TABLE IF NOT EXISTS public.profiles (
     id UUID PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
-    full_name TEXT NOT NULL DEFAULT 'Rani',
+    full_name TEXT NOT NULL DEFAULT 'SRI VACHAV',
     email TEXT NOT NULL DEFAULT 'ranisumansvi@gmail.com',
     avatar_url TEXT,
     target_role TEXT NOT NULL DEFAULT 'Software Engineer',
@@ -276,7 +276,7 @@ BEGIN
     INSERT INTO public.profiles (id, full_name, email)
     VALUES (
         NEW.id,
-        COALESCE(NULLIF(NEW.raw_user_meta_data ->> 'full_name', ''), 'Rani'),
+        COALESCE(NULLIF(NEW.raw_user_meta_data ->> 'full_name', ''), 'SRI VACHAV'),
         COALESCE(NULLIF(NEW.email, ''), 'ranisumansvi@gmail.com')
     )
     ON CONFLICT (id) DO NOTHING;

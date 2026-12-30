@@ -92,7 +92,7 @@ enum class SubscriptionTier(
 
 data class UserProfile(
     val id: String,
-    val fullName: String = "Rani",
+    val fullName: String = "SRI VACHAV",
     val email: String = "ranisumansvi@gmail.com",
     val targetRole: String,
     val experienceLevel: String,
@@ -101,7 +101,7 @@ data class UserProfile(
     val dailyGoalMinutes: Int = 30,
     val streakDays: Int = 5,
     val avatarInitials: String = fullName.split(" ").filter { it.isNotBlank() }.take(2)
-        .joinToString("") { it.first().uppercase() }.ifBlank { "R" }
+        .joinToString("") { it.first().uppercase() }.ifBlank { "SV" }
 )
 
 data class InterviewConfig(

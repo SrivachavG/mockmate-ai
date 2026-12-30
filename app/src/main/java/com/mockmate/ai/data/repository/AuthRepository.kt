@@ -72,7 +72,7 @@ class AuthRepository(
             fullName = email.substringBefore("@").replace(".", " ")
                 .split(" ").filter { it.isNotBlank() }
                 .joinToString(" ") { w -> w.replaceFirstChar { it.uppercase() } }
-                .ifBlank { "Rani" },
+                .ifBlank { "SRI VACHAV" },
             email = email.trim(),
             targetRole = "Android Engineer",
             experienceLevel = "Junior (1-2 yrs)",
@@ -155,7 +155,7 @@ class AuthRepository(
         if (existing != null) return existing.toDomain()
         val entity = ProfileEntity(
             id = guestId,
-            fullName = "Rani",
+            fullName = "SRI VACHAV",
             email = "ranisumansvi@gmail.com",
             targetRole = "Android Engineer",
             experienceLevel = "Junior (1-2 yrs)",

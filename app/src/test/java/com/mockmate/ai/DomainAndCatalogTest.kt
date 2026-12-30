@@ -52,8 +52,8 @@ class DomainAndCatalogTest {
             preferredSkills = listOf("Kotlin"),
             subscriptionTier = SubscriptionTier.FREE
         )
-        assertEquals("Rani", profile.fullName)
+        assertEquals("SRI VACHAV", profile.fullName)
         assertEquals("ranisumansvi@gmail.com", profile.email)
-        assertEquals("R", profile.avatarInitials)
+        assertEquals("SV", profile.avatarInitials)
     }
 }

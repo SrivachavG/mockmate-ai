@@ -170,7 +170,7 @@ fun UserProfileScreen(
                             contentAlignment = Alignment.Center
                         ) {
                             Text(
-                                text = profile?.avatarInitials ?: "R",
+                                text = profile?.avatarInitials ?: "SV",
                                 style = MaterialTheme.typography.headlineMedium,
                                 fontWeight = FontWeight.Bold,
                                 color = DarkCharcoal
@@ -178,7 +178,7 @@ fun UserProfileScreen(
                         }
                         Spacer(modifier = Modifier.width(14.dp))
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(profile?.fullName ?: "Rani", style = MaterialTheme.typography.titleLarge, color = SurfaceWhite)
+                            Text(profile?.fullName ?: "SRI VACHAV", style = MaterialTheme.typography.titleLarge, color = SurfaceWhite)
                             Text(profile?.email?.ifBlank { "ranisumansvi@gmail.com" } ?: "ranisumansvi@gmail.com", style = MaterialTheme.typography.bodySmall, color = SurfaceWhite.copy(alpha = 0.72f))
                             Spacer(modifier = Modifier.height(6.dp))
                             Surface(color = LimePrimary, shape = RoundedCornerShape(10.dp)) {
@@ -206,7 +206,7 @@ fun UserProfileScreen(
             Surface(color = SurfaceWhite, shape = RoundedCornerShape(22.dp), modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(
-                        text = "${profile?.fullName ?: "Rani"}'s Focus Skills",
+                        text = "${profile?.fullName ?: "SRI VACHAV"}'s Focus Skills",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold
                     )
