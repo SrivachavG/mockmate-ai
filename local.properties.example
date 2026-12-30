@@ -1,0 +1,12 @@
+# Copy this file to local.properties and fill in your SDK path & Supabase credentials.
+# Never commit API keys or LLM secrets into Android code — LLM keys belong in Supabase Edge Function secrets.
+sdk.dir=C\:\\Users\\Sunny\\AppData\\Local\\Android\\Sdk
+
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+
+# Optional Release Keystore (for ./gradlew assembleRelease)
+RELEASE_STORE_FILE=keystore/mockmate-release.jks
+RELEASE_STORE_PASSWORD=
+RELEASE_KEY_ALIAS=mockmate
+RELEASE_KEY_PASSWORD=

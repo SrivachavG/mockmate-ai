@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MockMate AI</string>
+    <string name="default_notification_channel_id">mockmate_reminders</string>
+    <string name="default_notification_channel_name">Practice Reminders</string>
+</resources>
